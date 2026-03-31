@@ -1,0 +1,136 @@
+/* General */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins', sans-serif;
+}
+
+body{
+  background:#000;
+  color:#fff;
+  padding-top:110px; /* navbar gap */
+}
+
+/* NAVBAR */
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  padding: 20px 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  backdrop-filter: blur(10px);
+  background: rgba(0,0,0,0.35);
+  z-index: 999;
+}
+
+.logo {
+  font-size: 30px;
+  font-weight: 700;
+  color: #fff;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #fff;
+  margin-left: 25px;
+  font-size: 16px;
+  transition: .3s;
+}
+
+.nav-links a:hover {
+  color: #ff3636;
+}
+
+.btn {
+  padding: 8px 15px;
+  background:#ff3636;
+  border-radius:8px;
+  color:white !important;
+  font-weight:600;
+}
+
+.btn:hover{
+  background:#d92d2d;
+  transform:scale(1.05);
+}
+
+.admin{
+  background:#555;
+}
+.admin:hover{
+  background:#222;
+}
+
+/* PAGE SECTION */
+.page {
+  width: 90%;
+  max-width: 900px;
+  margin: auto;
+  text-align: center;
+}
+
+.page h1 {
+  font-size: 42px;
+  margin-bottom: 20px;
+}
+.page p, li {
+  font-size: 18px;
+  color: #ccc;
+}
+
+/* JOIN FORM */
+.container{
+  max-width:450px;
+  margin:40px auto;
+  background:#111;
+  padding:30px;
+  border-radius:12px;
+  border:1px solid #222;
+  text-align:center;
+}
+
+input, select{
+  width:100%;
+  padding:12px;
+  margin:10px 0;
+  border-radius:8px;
+  background:#1a1a1a;
+  color:white;
+  border:1px solid #333;
+}
+
+button{
+  width:100%;
+  padding:12px;
+  margin-top:20px;
+  background:#ff3636;
+  border:none;
+  border-radius:8px;
+  font-size:18px;
+  color:white;
+}
+
+button:hover{
+  background:#d92d2d;
+  transform:scale(1.03);
+}
+
+/* ADMIN TABLE */
+table{
+  width:90%;
+  margin:20px auto;
+  background:#111;
+  border-collapse:collapse;
+}
+
+th, td{
+  padding:12px;
+  border:1px solid #333;
+}
+
+th{
+  background:#222;
+}

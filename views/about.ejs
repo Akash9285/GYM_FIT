@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GymFit - About</title>
+
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Poppins', sans-serif;
+    }
+
+    body{
+      background:#000;
+      color:#fff;
+    }
+
+    /* NAVBAR */
+    nav{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:20px 50px;
+      background:#111;
+      border-bottom:1px solid #222;
+    }
+
+    nav a{
+      color:#fff;
+      text-decoration:none;
+      margin:0 15px;
+      font-weight:500;
+    }
+
+    /* ABOUT MAIN WRAPPER */
+    .about-wrapper{
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      gap:40px;
+      padding:70px 40px;
+      max-width:1200px;
+      margin:auto;
+    }
+
+    .about-text{
+      flex:1;
+    }
+
+    .about-text h1{
+      font-size:45px;
+      margin-bottom:20px;
+      color:#ff3636;
+    }
+
+    .about-text p{
+      line-height:1.7;
+      opacity:0.85;
+      font-size:18px;
+    }
+
+    .about-img{
+      flex:1;
+    }
+
+    .about-img img{
+      width:100%;
+      border-radius:12px;
+      border:2px solid #222;
+    }
+
+    /* FEATURES SECTION */
+    .features{
+      display:grid;
+      grid-template-columns:repeat(auto-fit, minmax(260px, 1fr));
+      gap:25px;
+      padding:50px;
+      max-width:1200px;
+      margin:auto;
+    }
+
+    .feature-card{
+      background:#111;
+      padding:25px;
+      border-radius:12px;
+      border:1px solid #222;
+      text-align:center;
+      transition:0.3s;
+    }
+
+    .feature-card:hover{
+      transform:scale(1.05);
+      border-color:#ff3636;
+    }
+
+    .feature-card h3{
+      margin-bottom:10px;
+      font-size:22px;
+      color:#ff3636;
+    }
+
+    /* JOIN SECTION */
+    .join-section{
+      text-align:center;
+      padding:60px 20px;
+      background:#111;
+      margin-top:60px;
+      border-top:1px solid #222;
+    }
+
+    .join-section h2{
+      font-size:40px;
+      margin-bottom:15px;
+      color:#ff3636;
+    }
+
+    .join-section p{
+      font-size:18px;
+      opacity:0.8;
+      margin-bottom:25px;
+    }
+
+    .btn{
+      padding:12px 25px;
+      background:#ff3636;
+      text-decoration:none;
+      color:#fff;
+      font-size:18px;
+      border-radius:8px;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      transform:scale(1.05);
+      background:#d92f2f;
+    }
+
+    /* FOOTER */
+    footer{
+      background:#111;
+      padding:25px;
+      text-align:center;
+      margin-top:40px;
+      border-top:1px solid #222;
+      color:#aaa;
+      font-size:15px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav>
+    <h2>GymFit</h2>
+    <div>
+      <a href="/">Home</a>
+      <a href="/services">Services</a>
+      <a href="/about">About</a>
+      <a href="/join">Join</a>
+    </div>
+  </nav>
+
+  <!-- ABOUT SECTION -->
+  <div class="about-wrapper">
+
+    <div class="about-text">
+      <h1>About GymFit</h1>
+      <p>
+        GymFit is a premium fitness destination offering modern machines,
+        certified trainers, personalized diet guidance, group training programs,
+        and a highly motivating environment.  
+        Our mission is to help you transform your body with proper guidance,
+        discipline, and scientifically structured plans.
+      </p>
+    </div>
+
+    <div class="about-img">
+      <img src="https://images.unsplash.com/photo-1554284126-aa88f22d8b74" alt="Gym Image">
+    </div>
+
+  </div>
+
+  <!-- FEATURES -->
+  <div class="features">
+
+    <div class="feature-card">
+      <h3>Modern Equipment</h3>
+      <p>Latest imported machines for strength, cardio & functional training.</p>
+    </div>
+
+    <div class="feature-card">
+      <h3>Certified Trainers</h3>
+      <p>Our expert trainers guide you with correct form and routines.</p>
+    </div>
+
+    <div class="feature-card">
+      <h3>Nutrition Support</h3>
+      <p>Personalized diet plans for muscle gain & fat loss.</p>
+    </div>
+
+    <div class="feature-card">
+      <h3>Clean & Safe Gym</h3>
+      <p>Daily sanitization & a clean workout environment.</p>
+    </div>
+
+  </div>
+
+  <!-- JOIN SECTION -->
+  <div class="join-section">
+    <h2>Start Your Fitness Journey Today</h2>
+    <p>Join GymFit now and take the first step towards your transformation.</p>
+    <a href="/join" class="btn">Join Now</a>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    © 2026 GymFit. All Rights Reserved.
+  </footer>
+
+</body>
+</html>

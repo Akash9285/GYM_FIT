@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GymFit - Home</title>
+
+  <style>
+    @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap");
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background: #000;
+      color: #fff;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 50px;
+      background: #111;
+      border-bottom: 1px solid #222;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: 500;
+    }
+
+    /* HERO */
+    .hero {
+      height: 90vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: url("https://images.unsplash.com/photo-1518611012118-696072aa579a") center/cover no-repeat;
+      position: relative;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.65);
+    }
+
+    .hero-content {
+      position: relative;
+      text-align: center;
+      max-width: 700px;
+      z-index: 10;
+    }
+
+    .hero h1 {
+      font-size: 60px;
+      margin-bottom: 15px;
+      font-weight: 700;
+    }
+
+    .hero p {
+      font-size: 20px;
+      opacity: 0.8;
+    }
+
+    .btn {
+      margin-top: 25px;
+      padding: 12px 30px;
+      background: #ff3636;
+      text-decoration: none;
+      color: #fff;
+      font-size: 20px;
+      border-radius: 8px;
+      display: inline-block;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      transform: scale(1.05);
+      background: #d92f2f;
+    }
+
+    /* FEATURES */
+    .features {
+      display: flex;
+      justify-content: space-around;
+      padding: 60px 40px;
+      text-align: center;
+    }
+
+    .feature-box {
+      max-width: 250px;
+    }
+
+    .feature-box h3 {
+      font-size: 24px;
+      margin-bottom: 10px;
+      color: #ff3636;
+    }
+
+    /* WHY CHOOSE US */
+    .why {
+      padding: 60px 50px;
+      text-align: center;
+    }
+
+    .why h2 {
+      font-size: 40px;
+      margin-bottom: 30px;
+    }
+
+    .why-boxes {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+
+    .why-card {
+      background: #111;
+      padding: 20px;
+      border-radius: 12px;
+      border: 1px solid #222;
+      transition: .3s;
+    }
+
+    .why-card:hover {
+      transform: scale(1.05);
+      border-color: #ff3636;
+    }
+
+    /* GALLERY */
+    .gallery {
+      padding: 50px 40px;
+    }
+
+    .gallery h2 {
+      text-align: center;
+      margin-bottom: 25px;
+      font-size: 35px;
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 15px;
+    }
+
+    .gallery-grid img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+
+    /* PLANS */
+    .plans {
+      padding: 60px 40px;
+      text-align: center;
+    }
+
+    .plans h2 {
+      font-size: 38px;
+      margin-bottom: 25px;
+    }
+
+    .plan-cards {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .plan {
+      width: 250px;
+      background: #111;
+      padding: 25px;
+      border-radius: 12px;
+      border: 1px solid #222;
+      transition: 0.3s;
+    }
+
+    .plan:hover {
+      transform: scale(1.05);
+      border-color: #ff3636;
+    }
+
+    .plan h3 {
+      font-size: 24px;
+      margin-bottom: 10px;
+    }
+
+    .plan p {
+      opacity: 0.8;
+      margin-bottom: 15px;
+    }
+
+    /* FOOTER */
+    footer {
+      background: #111;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+      border-top: 1px solid #222;
+      opacity: .8;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav>
+    <h2>GymFit</h2>
+    <div>
+      <a href="/">Home</a>
+      <a href="/services">Services</a>
+      <a href="/about">About</a>
+      <a href="/join">Join</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Transform Your Body With GymFit</h1>
+      <p>Premium equipment • Expert trainers • Modern workout atmosphere</p>
+      <a href="/join" class="btn">Join Now</a>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="features">
+    <div class="feature-box">
+      <h3>Modern Machines</h3>
+      <p>Train with the latest & premium quality equipment.</p>
+    </div>
+    <div class="feature-box">
+      <h3>Expert Trainers</h3>
+      <p>Get trained by certified and experienced fitness coaches.</p>
+    </div>
+    <div class="feature-box">
+      <h3>Personal Guidance</h3>
+      <p>Customized diet & workout plans made just for you.</p>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE US -->
+  <section class="why">
+    <h2>Why Choose GymFit?</h2>
+    <div class="why-boxes">
+      <div class="why-card">
+        <h3>Premium Workout Environment</h3>
+        <p>Clean, hygienic and motivating gym atmosphere.</p>
+      </div>
+      <div class="why-card">
+        <h3>Affordable Membership</h3>
+        <p>Low-cost gym packages with high-quality facilities.</p>
+      </div>
+      <div class="why-card">
+        <h3>Flexible Timings</h3>
+        <p>Morning to night slots available.</p>
+      </div>
+      <div class="why-card">
+        <h3>24/7 Support</h3>
+        <p>Get support anytime from our fitness experts.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="gallery">
+    <h2>Gym Gallery</h2>
+    <div class="gallery-grid">
+      <img src="https://i.imgur.com/5bXS9Si.jpg">
+      <img src="https://i.imgur.com/v0fD1W2.jpg">
+      <img src="https://i.imgur.com/uG0B7pY.jpg">
+      <img src="https://i.imgur.com/zj4xPg1.jpg">
+    </div>
+  </section>
+
+  <!-- PLANS -->
+  <section class="plans">
+    <h2>Membership Plans</h2>
+    <div class="plan-cards">
+      <div class="plan">
+        <h3>₹999 / Monthly</h3>
+        <p>Perfect for beginners</p>
+      </div>
+      <div class="plan">
+        <h3>₹2499 / 3 Months</h3>
+        <p>Best for consistency</p>
+      </div>
+      <div class="plan">
+        <h3>₹6999 / Yearly</h3>
+        <p>Most affordable plan</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    © 2024 GymFit. All Rights Reserved.
+  </footer>
+
+</body>
+</html>

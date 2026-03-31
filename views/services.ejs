@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GymFit - Services</title>
+
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #000;
+      color: #fff;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 50px;
+      background: #111;
+      border-bottom: 1px solid #222;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: 500;
+    }
+
+    /* PAGE BANNER */
+    .banner {
+      height: 50vh;
+      background: url('https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b') center/cover no-repeat;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .banner::after {
+      content: "";
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      background: rgba(0,0,0,0.65);
+    }
+
+    .banner h1 {
+      position: relative;
+      font-size: 50px;
+      z-index: 10;
+      text-align: center;
+    }
+
+    /* SERVICES SECTION */
+    .services-section {
+      padding: 50px;
+      text-align: center;
+    }
+
+    .services-section h2 {
+      font-size: 38px;
+      margin-bottom: 20px;
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 25px;
+      padding-top: 30px;
+    }
+
+    .card {
+      background: #111;
+      padding: 25px;
+      border-radius: 12px;
+      border: 1px solid #222;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+      border-color: #ff3636;
+    }
+
+    .card h3 {
+      font-size: 22px;
+      margin-bottom: 10px;
+      color: #ff3636;
+    }
+
+    .card p {
+      opacity: 0.8;
+    }
+
+    /* FACILITIES */
+    .facilities {
+      padding: 50px;
+      background: #111;
+      border-top: 1px solid #222;
+      border-bottom: 1px solid #222;
+    }
+
+    .facilities h2 {
+      text-align: center;
+      margin-bottom: 25px;
+      font-size: 32px;
+    }
+
+    .facility-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+    }
+
+    .facility {
+      padding: 20px;
+      background: #000;
+      border-radius: 10px;
+      border: 1px solid #222;
+      text-align: center;
+    }
+
+    /* CTA */
+    .cta {
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    .btn {
+      margin-top: 15px;
+      padding: 12px 30px;
+      background: #ff3636;
+      color: #fff;
+      text-decoration: none;
+      font-size: 18px;
+      border-radius: 8px;
+      display: inline-block;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      transform: scale(1.05);
+      background: #d92f2f;
+    }
+
+    /* FOOTER */
+    footer {
+      background: #111;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+      border-top: 1px solid #222;
+      opacity: .8;
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav>
+    <h2>GymFit</h2>
+    <div>
+      <a href="/">Home</a>
+      <a href="/services">Services</a>
+      <a href="/about">About</a>
+      <a href="/join">Join</a>
+    </div>
+  </nav>
+
+  <!-- BANNER -->
+  <section class="banner">
+    <h1>Our Services</h1>
+  </section>
+
+
+  <!-- SERVICES SECTION -->
+  <section class="services-section">
+    <h2>What We Offer</h2>
+    <div class="services">
+
+      <div class="card">
+        <h3>Strength Training</h3>
+        <p>Build muscle using premium dumbbells, barbells & machine weights.</p>
+      </div>
+
+      <div class="card">
+        <h3>Cardio Training</h3>
+        <p>Modern treadmills, cycling machines & HIIT workouts for fat loss.</p>
+      </div>
+
+      <div class="card">
+        <h3>Personal Trainer</h3>
+        <p>One-on-one fitness program designed by certified trainers.</p>
+      </div>
+
+      <div class="card">
+        <h3>Diet & Nutrition</h3>
+        <p>Customized diet plans aimed at weight gain, weight loss & strength.</p>
+      </div>
+
+      <div class="card">
+        <h3>CrossFit Sessions</h3>
+        <p>High-intensity workouts designed to push your limits.</p>
+      </div>
+
+      <div class="card">
+        <h3>Yoga & Flexibility</h3>
+        <p>Relaxation, stretching & flexibility improvement sessions.</p>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- FACILITIES -->
+  <section class="facilities">
+    <h2>Our Facilities</h2>
+    <div class="facility-grid">
+      <div class="facility">🔥 Fully Air-Conditioned Gym</div>
+      <div class="facility">💪 Premium Quality Equipment</div>
+      <div class="facility">🧼 Clean & Hygienic Environment</div>
+      <div class="facility">👟 Separate Zone for Cardio</div>
+      <div class="facility">🏋️‍♂️ Strength Training Zone</div>
+      <div class="facility">📶 Free WiFi for Members</div>
+    </div>
+  </section>
+
+
+  <!-- CALL TO ACTION -->
+  <section class="cta">
+    <h2>Ready to Transform Your Body?</h2>
+    <p>Join GymFit today and start your fitness journey!</p>
+    <a href="/join" class="btn">Join Now</a>
+  </section>
+
+
+  <!-- FOOTER -->
+  <footer>
+    © 2024 GymFit. All Rights Reserved.
+  </footer>
+
+</body>
+</html>
